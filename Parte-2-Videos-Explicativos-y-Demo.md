@@ -7,4 +7,8 @@ Primero corremos una instancia del proyecto en el puerto 9001.
 Despues, la segunda instancia en el puerto 9002 y así para los demás preyectos correremos dos instancias.
 
 ## Restador:
-## Instalación
+## Multiplicador:
+## Divisor:
+# Corriendo Calculadora
+# Probando en Postman
+Para esta instancia probaremos las uris que se encuentras en el readme desde postman, verificando cada uno de los endpoints.
