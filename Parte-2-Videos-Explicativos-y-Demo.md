@@ -1,10 +1,10 @@
 # Corriendo el Servidor
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/20133737-fc94-43c2-aeaa-d924c1641ee3/server.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210912%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210912T034518Z&X-Amz-Expires=86400&X-Amz-Signature=abf8fb018e9c5525ba1ff0c33d63e7b037b31bd57c4f61a84cbad1962932c6eb&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22server.gif%22)
-Click [here](quora.com/profile/Ashish-Kulkarni-100) to go to my Quora profile. 
 # Corriendo Operaciones
 ## Sumador:
 - Primero corremos una instancia del proyecto en el puerto 9001
 
+Click [here](shorturl.at/tJQ68) to go to my Quora profile. 
 
 
 - Después, la segunda instancia en el puerto 9002 y así para los demás preyectos correremos dos instancias.
