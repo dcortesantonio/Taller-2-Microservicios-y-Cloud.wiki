@@ -24,6 +24,6 @@
 
 # Probando en Postman
 Para esta instancia probaremos las uris que se encuentras en el readme desde postman, verificando cada uno de los endpoints.
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d7c728ac-3a39-45f8-987c-f1e4dce49ca7/divisor.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210912%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210912T034406Z&X-Amz-Expires=86400&X-Amz-Signature=54771c59bd0aef3d54b2065c97c0f0e453eebf27a573df48df327de81e839895&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22divisor.gif%22)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6db22211-f1f6-4c70-aa2c-c1ad909ea8e3/restador.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210912%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210912T034456Z&X-Amz-Expires=86400&X-Amz-Signature=7d397b877c0bdd652ef1c92b37da1e92ffa729667b03a42099f4b0df72bbc527&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22restador.gif%22)
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/802bbf60-3008-486e-b65f-452157520a21/postman.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210912%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210912T034443Z&X-Amz-Expires=86400&X-Amz-Signature=65e56d72b36418d8d64aa1d50509657863cdf3a5a5d6a09e1fe254c7a7be5582&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22postman.gif%22)
