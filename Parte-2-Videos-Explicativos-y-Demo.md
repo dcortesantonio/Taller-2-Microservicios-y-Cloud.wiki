@@ -3,7 +3,7 @@
 
 # Corriendo Operaciones
 ## Sumador:
-- Primero corremos una instancia del proyecto en el puerto 9001.
+- Primero corremos una instancia del proyecto en el puerto 9001
 
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8ded488b-c47c-4808-a131-7a7bfe6b94cd/sumador1.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210912%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210912T034533Z&X-Amz-Expires=86400&X-Amz-Signature=319f950fb5b8ba909bbbb0bd7c73ff3322ee239de156a9a05412a6d65ffed05c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22sumador1.gif%22)
 
