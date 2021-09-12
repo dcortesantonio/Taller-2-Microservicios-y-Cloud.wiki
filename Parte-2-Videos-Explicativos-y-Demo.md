@@ -3,8 +3,8 @@
 
 # Corriendo Operaciones
 ## Sumador:
-Primero corremos una instancia del proyecto en el puerto 9001.
-Despues, la segunda instancia en el puerto 9002 y así para los demás preyectos correremos dos instancias.
+- Primero corremos una instancia del proyecto en el puerto 9001.
+- Después, la segunda instancia en el puerto 9002 y así para los demás preyectos correremos dos instancias.
 
 ## Restador:
 ## Multiplicador:
