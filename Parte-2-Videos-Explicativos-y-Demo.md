@@ -13,7 +13,7 @@
 
 ## Restador:
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/6db22211-f1f6-4c70-aa2c-c1ad909ea8e3/restador.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210912%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210912T034456Z&X-Amz-Expires=86400&X-Amz-Signature=7d397b877c0bdd652ef1c92b37da1e92ffa729667b03a42099f4b0df72bbc527&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22restador.gif%22)
-
+[shorturl.at/tJQ68](Sen¿gunda instancia sumador)
 ## Multiplicador:
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/fa3ef244-f4c3-48e6-979a-fc628b03084f/multiplicador.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210912%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210912T034422Z&X-Amz-Expires=86400&X-Amz-Signature=d33ed10b646e3530b1559b37f4331a085c07feb5f296b53e2d5957272dd5b28a&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22multiplicador.gif%22)
 
